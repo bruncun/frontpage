@@ -1,0 +1,15 @@
+spec
+guidance
+starter
+data
+pnpm-lock.yaml
+.next
+.nx
+coverage
+storybook-static
+playwright-report
+test-results
+next-env.d.ts
+README.md
+README-template.md
+.lighthouseci

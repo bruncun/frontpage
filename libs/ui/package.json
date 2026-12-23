@@ -1,0 +1,35 @@
+{
+  "name": "@frontpage/ui",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./button": "./src/components/Button/Button.tsx",
+    "./globals.css": "./src/styles/globals.css"
+  },
+  "scripts": {
+    "lint": "eslint . --max-warnings 0",
+    "typecheck": "tsc --noEmit",
+    "test": "jest --coverage",
+    "storybook": "storybook dev -p 6006",
+    "build": "storybook build -o storybook-static"
+  },
+  "nx": {
+    "tags": [
+      "type:ui"
+    ]
+  },
+  "dependencies": {
+    "radix-ui": "^1.9.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@storybook/addon-a11y": "^11.1.0",
+    "@storybook/addon-docs": "^11.1.0",
+    "@storybook/react-vite": "^11.1.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "storybook": "^11.1.0",
+    "vite": "^8.4.5"
+  }
+}
