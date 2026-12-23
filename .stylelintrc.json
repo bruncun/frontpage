@@ -20,5 +20,13 @@
     ],
     "import-notation": "string"
   },
-  "ignoreFiles": ["**/coverage/**", "**/storybook-static/**", "**/.next/**"]
+  "ignoreFiles": ["**/coverage/**", "**/storybook-static/**", "**/.next/**"],
+  "overrides": [
+    {
+      "files": ["**/styles/tokens.css"],
+      "rules": {
+        "scale-unlimited/declaration-strict-value": null
+      }
+    }
+  ]
 }

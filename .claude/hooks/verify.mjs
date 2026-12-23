@@ -11,6 +11,7 @@ const result = spawnSync('pnpm', ['exec', 'nx', 'run-many', '-t', 'typecheck', '
 });
 
 if (result.status !== 0) {
-  console.error(`Type check or tests fail:\n${`${result.stdout}${result.stderr}`.slice(-4000)}`);
+  const output = result.stdout + result.stderr;
+  console.error(`Type check or tests fail:\n${output.slice(-4000)}`);
   process.exit(2);
 }

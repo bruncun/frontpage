@@ -59,3 +59,5 @@ storybook-static/
 *.tsbuildinfo
 .lighthouseci
 storybook.lock
+.vitest-attachments
+__screenshots__

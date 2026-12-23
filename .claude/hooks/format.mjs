@@ -11,9 +11,9 @@ const run = (args) => spawnSync('pnpm', ['exec', ...args], { cwd: root, encoding
 if (!file.startsWith(`${root}/`)) process.exit(0);
 
 const results = [];
-if (/\.(ts|tsx|js|mjs)$/.test(file))
+if (/\.(?:ts|tsx|js|mjs)$/.test(file))
   results.push(run(['eslint', '--fix', '--max-warnings', '0', '--no-warn-ignored', file]));
-if (/\/(apps|libs)\/.*\.css$/.test(file)) results.push(run(['stylelint', '--fix', file]));
+if (/\/(?:apps|libs)\/.*\.css$/.test(file)) results.push(run(['stylelint', '--fix', file]));
 results.push(run(['prettier', '--write', '--ignore-unknown', file]));
 
 const failed = results.filter((result) => result.status !== 0);

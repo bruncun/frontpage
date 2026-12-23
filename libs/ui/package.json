@@ -9,7 +9,7 @@
   "scripts": {
     "lint": "eslint . --max-warnings 0",
     "typecheck": "tsc --noEmit",
-    "test": "jest --coverage",
+    "test": "vitest run --coverage",
     "storybook": "storybook dev -p 6006",
     "build": "storybook build -o storybook-static"
   },
@@ -26,6 +26,7 @@
   "devDependencies": {
     "@storybook/addon-a11y": "^11.1.0",
     "@storybook/addon-docs": "^11.1.0",
+    "@storybook/addon-vitest": "^11.1.0",
     "@storybook/react-vite": "^11.1.0",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",

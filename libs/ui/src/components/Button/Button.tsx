@@ -18,7 +18,7 @@ export function Button({
   const Component = asChild ? Slot.Root : 'button';
   return (
     <Component
-      className={[styles.button, styles[variant], className].filter(Boolean).join(' ')}
+      className={[styles['button'], styles[variant], className].filter(Boolean).join(' ')}
       {...(asChild ? {} : { type })}
       {...props}
     />

@@ -6,8 +6,9 @@
       "{projectRoot}/**/*",
       "{workspaceRoot}/tsconfig.base.json",
       "{workspaceRoot}/eslint.config.mjs",
-      "{workspaceRoot}/jest.preset.js",
-      "{workspaceRoot}/starter/tokens.css"
+      "{workspaceRoot}/vitest.shared.ts",
+      "{workspaceRoot}/vitest.setup.ts",
+      "{workspaceRoot}/quality-baseline.json"
     ]
   },
   "targetDefaults": {
