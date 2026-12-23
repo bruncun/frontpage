@@ -17,6 +17,7 @@
     "knip": "knip",
     "verify:gates": "node scripts/verify-gates.mjs",
     "ratchet": "node scripts/ratchet.mjs",
+    "board": "node scripts/board.mjs",
     "e2e": "nx run web:e2e",
     "prepare": "husky"
   },

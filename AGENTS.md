@@ -14,6 +14,11 @@ A full-stack RSS and Atom reader. Next.js, TypeScript, Nx, CSS Modules, Radix. A
 | `pnpm verify:gates`            | Prove that the lint gates catch faults |
 | `pnpm ratchet`                 | Quality limits only improve            |
 
+## Board
+
+`pnpm board <issue>` prints the card status. `pnpm board <issue> "In progress"` moves it. Only the
+user sets Ready. Do not use `gh project`: the session token cannot read the board.
+
 ## Architecture
 
 - `apps/web`: Next.js. `app/` (thin routes), `features/`, `components/`, `lib/`, `testing/`.
