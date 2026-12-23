@@ -15,6 +15,10 @@ Decisions are in [adr/](adr/). This file holds only the order of work.
 
 **First release:** Phases 0 to 4.
 
+**Time budget:** about one week. Finish the first release before anything else. After it: AI summaries
+and the accessibility pass, then stretch features and design challenges only if time remains. Keep
+process work small, and add automation only when a manual step hurts.
+
 ## Before the work that needs it
 
 - Data: an ADR with DynamoDB access patterns, before the API. Feed items are shared; read state and
