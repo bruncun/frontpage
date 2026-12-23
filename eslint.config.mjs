@@ -5,11 +5,13 @@ import nx from '@nx/eslint-plugin';
 import vitest from '@vitest/eslint-plugin';
 import prettier from 'eslint-config-prettier';
 import importPlugin from 'eslint-plugin-import';
+import jestDom from 'eslint-plugin-jest-dom';
 import a11y from 'eslint-plugin-jsx-a11y';
 import playwright from 'eslint-plugin-playwright';
 import reactHooks from 'eslint-plugin-react-hooks';
 import regexp from 'eslint-plugin-regexp';
 import sonarjs from 'eslint-plugin-sonarjs';
+import storybook from 'eslint-plugin-storybook';
 import testingLibrary from 'eslint-plugin-testing-library';
 import { defineConfig, globalIgnores } from 'eslint/config';
 import { existsSync, readdirSync } from 'node:fs';
@@ -112,10 +114,31 @@ export default defineConfig(
   },
   {
     files: ['**/*.test.{ts,tsx}'],
-    extends: [vitest.configs.recommended, testingLibrary.configs['flat/react']],
+    extends: [
+      vitest.configs.recommended,
+      testingLibrary.configs['flat/react'],
+      jestDom.configs['flat/recommended'],
+    ],
     rules: { 'max-lines': 'off', 'max-lines-per-function': 'off' },
   },
   { files: ['apps/web/e2e/**/*.ts'], extends: [playwright.configs['flat/recommended']] },
+  ...storybook.configs['flat/recommended'],
+  {
+    files: ['apps/web/**/*.{ts,tsx}'],
+    rules: {
+      'no-restricted-imports': [
+        'error',
+        {
+          patterns: [
+            {
+              group: ['radix-ui', 'radix-ui/*', '@radix-ui/*'],
+              message: 'Import the component from @frontpage/ui. Add it there if it is missing.',
+            },
+          ],
+        },
+      ],
+    },
+  },
   {
     // Tooling scripts run `git` and `pnpm` from PATH on purpose.
     files: ['scripts/**', '.claude/hooks/**'],

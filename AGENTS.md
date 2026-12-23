@@ -23,6 +23,8 @@ A full-stack RSS and Atom reader. Next.js, TypeScript, Nx, CSS Modules, Radix. A
 
 ## Rules
 
+- Import Radix only in `libs/ui`.
+
 - Write the acceptance test first. Follow `docs/adr/0004-testing.md`.
 - Do not disable a lint rule, weaken a test or add a dependency without a reason in the PR.
 - Never push to `main`. The user approves "Ready" and merges.

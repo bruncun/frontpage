@@ -21,6 +21,10 @@ const samples = {
     code: "export function f(x: 'a' | 'b'): number {\n  switch (x) {\n    case 'a':\n      return 1;\n  }\n  return 0;\n}\n",
     rule: '@typescript-eslint/switch-exhaustiveness-check',
   },
+  'gate-b/radix.ts': {
+    code: "export { Slot } from 'radix-ui';\n",
+    rule: 'no-restricted-imports',
+  },
   'gate-b/disable.ts': {
     code: '// eslint-disable-next-line no-console\nconsole.log(1);\n',
     rule: '@eslint-community/eslint-comments/require-description',
