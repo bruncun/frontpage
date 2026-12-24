@@ -23,6 +23,7 @@ user sets Ready. Do not use `gh project`: the session token cannot read the boar
 
 - `apps/web`: Next.js. `app/` (thin routes), `features/`, `components/`, `lib/`, `testing/`.
 - `libs/ui`: shared Radix components and stories.
+- `libs/feed-parser`: pure RSS and Atom parser. It returns unsanitized HTML in `unsafe` fields.
 - Code flows one way: shared, then features, then app. Lint enforces it.
 - Create a lib only when its first code arrives.
 
