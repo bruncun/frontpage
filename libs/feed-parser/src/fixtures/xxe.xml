@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE rss [<!ENTITY x SYSTEM "file:///etc/passwd">]>
+<rss version="2.0"><channel><title>Blog</title><link>https://example.com/</link><description>News</description>
+<item><title>&x;</title></item>
+</channel></rss>
